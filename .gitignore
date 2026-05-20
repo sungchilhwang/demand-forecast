@@ -1,0 +1,36 @@
+# 데이터 파일 (개인정보·용량 이슈)
+data/retail_sales_history.xlsx
+data/.retail_sales_history_backup.xlsx
+
+# 출력 파일 (재현 가능하므로 제외)
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 환경
+.env
+*.env
+anaconda3/
+envs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# 로그
+*.log
+
+# 테스트 파일
+test_*.csv
